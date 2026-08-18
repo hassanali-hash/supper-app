@@ -1,0 +1,6 @@
+{
+  "name": "N1 Super App - Enterprise Unified Ecosystem",
+  "description": "Enterprise-grade unified super app frontend prototype combining multi-vendor marketplace, ride booking, on-demand services, digital wallet, KYC, and operations admin control center.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
